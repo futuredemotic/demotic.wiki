@@ -17,11 +17,9 @@ Now we’ll start the setup of the WI-Fi on Raspberry Pi. RaspyFi comes with Wic
 
 
 
-`
-sudo apt-get update
-sudo apt-get install wicd-curses
-sudo wicd-curses
-`
+`sudo apt-get update`
+`sudo apt-get install wicd-curses`
+`sudo wicd-curses`
 
 You’ll get a list of the wireless network found by the Raspberry PI
 
