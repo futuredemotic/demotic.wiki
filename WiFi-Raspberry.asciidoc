@@ -6,6 +6,8 @@ La guida si riferisce al modello TP-LINK AC600 su raspberry
 sudo apt-get update
 sudo apt-get upgrade 
 
+sudo reboot
+
 Installare i driver del kernel:
 
 sudo wget https://dl.dropboxusercontent.com/u/80256631/install-wifi -O /usr/bin/install-wifi
