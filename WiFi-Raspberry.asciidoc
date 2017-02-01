@@ -13,4 +13,6 @@ sudo chmod +x /usr/bin/install-wifi
 
 sudo install-wifi -h
 
+Configurare la rete Wlan0 con la procedura descritta nel link sotto
+
 http://www.raspyfi.com/wi-fi-on-raspberry-pi-a-simple-guide/
