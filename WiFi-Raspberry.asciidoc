@@ -1,6 +1,10 @@
 **Configurare WiFi dongle in Raspberry pi 3**
 
-La guida si riferisce al modello TP-LINK AC600 su raspberry 
+La guida si riferisce al modello TP-LINK AC600 su raspberry
+
+
+sudo apt-get update
+sudo apt-get upgrade 
 
 Installare i driver del kernel:
 
