@@ -4,7 +4,9 @@ La guida si riferisce al modello TP-LINK AC600 su raspberry
 
 Installare i driver del kernel:
 
-++sudo wget https://dl.dropboxusercontent.com/u/80256631/install-wifi -O /usr/bin/install-wifi
-sudo chmod +x /usr/bin/install-wifi++
+sudo wget https://dl.dropboxusercontent.com/u/80256631/install-wifi -O /usr/bin/install-wifi
+sudo chmod +x /usr/bin/install-wifi
+
+sudo install-wifi -h
 
 http://www.raspyfi.com/wi-fi-on-raspberry-pi-a-simple-guide/
